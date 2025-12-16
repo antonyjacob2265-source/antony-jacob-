@@ -1,0 +1,7 @@
+{
+  "name": "SonarAI - Mine vs Rock Classifier",
+  "description": "A tactical submarine interface using computer vision to differentiate between naval mines and rocks in underwater imagery.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
